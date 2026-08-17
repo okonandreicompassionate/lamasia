@@ -1,0 +1,6 @@
+{
+  "name": "La Masia: El Futuro - Infinite Football RPG & Player Sim",
+  "description": "An infinite AI-powered choose-your-own-adventure football career RPG set in FC Barcelona's legendary La Masia academy. Experience dynamic story branching, match moments, contract negotiations, lifestyle spending, family relationships, live inventory, and multi-turn AI roleplay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
